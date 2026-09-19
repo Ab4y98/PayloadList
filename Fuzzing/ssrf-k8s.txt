@@ -1,0 +1,14 @@
+http://127.0.0
+http://127.0.0
+http://default.svc
+http://cluster.local
+http://localhost:10255/pods
+http://localhost:10250/
+http://169.254.169
+http://169.254.169iam/security-credentials/
+http://google.internal
+http://169.254.169
+http://127.0.0
+http://127.0.0
+http://127.0.0.1:80\@169.254.169.254/
+http://::1
